@@ -12,13 +12,13 @@ Unofficial local desktop-style manager for [CloakBrowser](https://github.com/Clo
 
 ## Screenshots
 
-![Chinese home page](docs/screenshots/home-zh.png)
+![Chinese home page](./screenshots/home-zh.png)
 
-![English profiles page](docs/screenshots/profiles-en.png)
+![English profiles page](./screenshots/profiles-en.png)
 
-![Chinese proxy page](docs/screenshots/proxy-zh.png)
+![Chinese proxy page](./screenshots/proxy-zh.png)
 
-![English new profile dialog](docs/screenshots/new-profile-en.png)
+![English new profile dialog](./screenshots/new-profile-en.png)
 
 ## 中文说明
 
