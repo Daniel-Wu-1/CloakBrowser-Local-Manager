@@ -110,23 +110,6 @@ powershell -ExecutionPolicy Bypass -File .\setup_local.ps1
 - `socks5://user:pass@host:port`：通用 SOCKS5 代理。
 - `socks5h://user:pass@host:port`：DNS 也交给代理端解析，通常更适合减少本地 DNS 泄漏。
 
-### 发布到 GitHub 前请检查
-
-不要上传这些内容：
-
-- `profiles/`
-- `profile/`
-- `exports/`
-- `.venv/`
-- `license_key.txt`
-- `binary_path.txt`
-- `fingerprint_seed.txt`
-- `runner.pid`
-- `*.zip`
-- `*.log`
-- 浏览器导出的环境包、Cookie、账号资料、登录状态文件
-
-本项目已经包含 `.gitignore`，但发布前仍建议自己检查一遍。
 
 ### 免责声明
 
@@ -222,23 +205,6 @@ After that, double-click the desktop shortcut to use the app.
 - `socks5://user:pass@host:port`: general SOCKS5 proxy.
 - `socks5h://user:pass@host:port`: DNS is resolved through the proxy, which can reduce local DNS leakage.
 
-### Before Publishing To GitHub
-
-Do not upload these files or folders:
-
-- `profiles/`
-- `profile/`
-- `exports/`
-- `.venv/`
-- `license_key.txt`
-- `binary_path.txt`
-- `fingerprint_seed.txt`
-- `runner.pid`
-- `*.zip`
-- `*.log`
-- exported profile archives, cookies, account data, or login state
-
-This project includes `.gitignore`, but you should still check before pushing.
 
 ### Disclaimer
 
